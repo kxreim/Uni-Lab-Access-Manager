@@ -89,29 +89,6 @@
   </tbody>
 </table>
 
-<hr>
-
-<h2>🖥️ Terminal Showcase</h2>
-
-<pre>
-============================================================
-   UNIVERSITY RESEARCH LAB ACCESS CONTROL TERMINAL
-============================================================
-  [1] Submit New Lab Access Request      (Circular Queue)
-  [2] Process / Approve Next Request     (FIFO Dispatch)
-  [3] View Pending Access Requests       (Queue Display)
-  [4] Search Researcher by Badge ID      (BST Lookup)
-  [5] Display Sorted Access Records      (BST In-Order)
-  [6] Revoke Researcher Lab Clearance    (List &amp; BST Purge)
-  [7] Inspect Recent Security Audit Log  (LIFO Stack)
-  [0] Exit Terminal
-============================================================
-> Select operation: 4
-> Enter Researcher ID: 200069107
-[BST HIT] ID: 200069107 | Status: AUTHORIZED
-</pre>
-
-<hr>
 
 <h2>🛠️ Instructions to Compile and Run</h2>
 
