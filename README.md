@@ -92,13 +92,7 @@
 
 <h2>🛠️ Instructions to Compile and Run</h2>
 
-<h3>1. Clone the Repository</h3>
-<pre>
-git clone https://github.com/kxreim/Uni-Lab-Access-Manager.git
-cd Uni-Lab-Access-Manager
-</pre>
 
-<h3>2. Build &amp; Run</h3>
 
 <h4>Visual Studio (Windows)</h4>
 <ol>
