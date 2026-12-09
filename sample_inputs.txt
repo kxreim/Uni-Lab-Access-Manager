@@ -1,0 +1,438 @@
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 1
+Enter request ID: 200069107
+Enter requester name: Kareem Hamdy
+Request submitted successfully
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 1
+Enter request ID: 200076467
+Enter requester name: Omar Ahmed
+Request submitted successfully
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 1
+Enter request ID: 200082617
+Enter requester name: Saif Tamer
+Request submitted successfully
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 3
+Pending requests:
+[ID: 200069107 | Name: Kareem Hamdy]
+[ID: 200076467 | Name: Omar Ahmed]
+[ID: 200082617 | Name: Saif Tamer]
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 12
+Next request -> ID: 200069107 | Name: Kareem Hamdy
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 2
+Request [ID: 200069107 | Name: Kareem Hamdy] - Approve? (y/n): y
+Approved
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 2
+Request [ID: 200076467 | Name: Omar Ahmed] - Approve? (y/n): y
+Approved
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 2
+Request [ID: 200082617 | Name: Saif Tamer] - Approve? (y/n): n
+Rejected and removed from active records
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 4
+Authorized users:
+- ID: 200069107 | Name: Kareem Hamdy
+- ID: 200076467 | Name: Omar Ahmed
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 10
+Authorized users sorted alphabetically by Name!
+Authorized users:
+- ID: 200069107 | Name: Kareem Hamdy
+- ID: 200076467 | Name: Omar Ahmed
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 6
+Enter request ID: 200069107
+Request found -> ID: 200069107 | Name: Kareem Hamdy
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 7
+All requests (Inorder - sorted by ID):
+- ID: 200069107 | Name: Kareem Hamdy
+- ID: 200076467 | Name: Omar Ahmed
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 8
+All requests (Preorder traversal):
+- ID: 200069107 | Name: Kareem Hamdy
+- ID: 200076467 | Name: Omar Ahmed
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 9
+Enter ID to update name: 200076467
+Current Name: Omar Ahmed
+Enter new name: Omar Rashad
+Name updated across all records successfully!
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 13
+Enter user ID: 200076467
+User found -> ID: 200076467 | Name: Omar Rashad
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 5
+Enter ID to revoke access: 200076467
+Access revoked for Omar Rashad
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 11
+Recent changes (latest first):
+- Revoked Access -> ID: 200076467 (Omar Rashad)
+- Updated Name -> ID: 200076467 to (Omar Rashad)
+- Rejected & Deleted -> ID: 200082617 (Saif Tamer)
+- Approved -> ID: 200076467 (Omar Ahmed)
+- Approved -> ID: 200069107 (Kareem Hamdy)
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 14
+Pending requests: 0
+Change records: 5
+Latest change: Revoked Access -> ID: 200076467 (Omar Rashad)
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 15
+The removed record is: Revoked Access -> ID: 200076467 (Omar Rashad)
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder - Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Sort authorized users by Name
+11. Display recent changes (Stack)
+12. Peek next pending request
+13. Search authorized user by ID (Linked List)
+14. Show queue and stack status
+15. Remove latest change record
+16. Exit
+Enter your choice: 16
+Exiting program...
+
+C:\Users\11\source\repos\ConsoleApplication11\x64\Debug\ConsoleApplication11.exe (process 20868) exited with code 0 (0x0).
+To automatically close the console when debugging stops, enable Tools->Options->Debugging->Automatically close the console when debugging stops.
+Press any key to close this window . . .
