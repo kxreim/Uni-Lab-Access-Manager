@@ -100,7 +100,7 @@ cd Uni-Lab-Access-Manager
 
 <h3>2. Build &amp; Run</h3>
 
-<h4>Option A: Visual Studio (Windows)</h4>
+<h4>Visual Studio (Windows)</h4>
 <ol>
   <li>Launch <strong>Visual Studio</strong> and select <strong>Create a new project</strong> → <strong>Empty Project (C++)</strong>.</li>
   <li>In <strong>Solution Explorer</strong>, right-click <strong>Source Files</strong> → <strong>Add</strong> → <strong>Existing Item...</strong> and select <code>SourceCode.cpp</code>.</li>
@@ -108,22 +108,6 @@ cd Uni-Lab-Access-Manager
   <li>Press <strong><code>Ctrl + F5</code></strong> (Start Without Debugging) to compile and run the console application.</li>
 </ol>
 
-<h4>Option B: Command Line with <code>g++</code> (Windows / Linux / macOS)</h4>
-<pre>
-g++ -std=c++17 -Wall SourceCode.cpp -o LabAccessManager
-./LabAccessManager
-</pre>
-
-<h3>3. Reproduce Demo with Sample Inputs (Optional)</h3>
-<pre>
-# Windows PowerShell
-Get-Content sample_inputs.txt | .\LabAccessManager.exe
-
-# Linux / macOS / Git Bash
-./LabAccessManager &lt; sample_inputs.txt
-</pre>
-
-<hr>
 
 <h2>📦 Repository Contents</h2>
 
