@@ -333,7 +333,7 @@ int main() {
 
         cout << "6. Search request by ID (BST)\n";
 
-        cout << "7. Display all requests (Inorder. Sorted by ID) \n";
+        cout << "7. Display all requests (Inorder, Sorted by ID) \n";
 
         cout << "8. Display all requests (Preorder)\n";
 
