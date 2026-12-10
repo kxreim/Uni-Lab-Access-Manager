@@ -69,7 +69,7 @@
       <td><code>O(1)</code> Enqueue / Dequeue</td>
     </tr>
     <tr>
-      <td><strong>Authorized Roster</strong></td>
+      <td><strong>Authorized List</strong></td>
       <td>Singly Linked List</td>
       <td>Dynamic list of approved lab personnel with ID sorting and revocation</td>
       <td><code>O(1)</code> Insert / <code>O(n)</code> Delete &amp; Search</td>
