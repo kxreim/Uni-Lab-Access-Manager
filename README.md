@@ -50,7 +50,7 @@
 
 <hr>
 
-<h2>⚡ Core Subsystems &amp; Complexity</h2>
+<h2>⚡ Summarized Core Subsystems &amp; Complexity</h2>
 
 <table>
   <thead>
