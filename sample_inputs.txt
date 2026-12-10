@@ -1,13 +1,12 @@
-
 ====== Lab Access Manager ======
 1. Submit access request
 2. Process next request
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -27,9 +26,9 @@ Request submitted successfully
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -49,9 +48,9 @@ Request submitted successfully
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -62,7 +61,7 @@ Request submitted successfully
 16. Exit
 Enter your choice: 1
 Enter request ID: 200082617
-Enter requester name: Saif Tamer
+Enter requester name: Saif tamer
 Request submitted successfully
 
 ====== Lab Access Manager ======
@@ -71,9 +70,9 @@ Request submitted successfully
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -82,12 +81,11 @@ Request submitted successfully
 14. Show queue and stack status
 15. Remove change record
 16. Exit
-Enter your choice:
-3
+Enter your choice: 3
 Pending requests:
 [ID: 200069107 | Name: Kareem Hamdy]
 [ID: 200076467 | Name: Omar Ahmed]
-[ID: 200082617 | Name: Saif Tamer]
+[ID: 200082617 | Name: Saif tamer]
 
 ====== Lab Access Manager ======
 1. Submit access request
@@ -95,9 +93,9 @@ Pending requests:
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -115,9 +113,9 @@ Next request -> ID: 200069107 | Name: Kareem Hamdy
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -127,7 +125,7 @@ Next request -> ID: 200069107 | Name: Kareem Hamdy
 15. Remove change record
 16. Exit
 Enter your choice: 2
-Request [ID: 200069107 | Name: Kareem Hamdy] - Approve? (y/n): Y
+Request [ID: 200069107 | Name: Kareem Hamdy] - Approve? (y/n): y
 Approved
 
 ====== Lab Access Manager ======
@@ -136,9 +134,9 @@ Approved
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -157,9 +155,9 @@ Approved
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -169,7 +167,7 @@ Approved
 15. Remove change record
 16. Exit
 Enter your choice: 2
-Request [ID: 200082617 | Name: Saif Tamer] - Approve? (y/n): n
+Request [ID: 200082617 | Name: Saif tamer] - Approve? (y/n): n
 Rejected and removed from active records
 
 ====== Lab Access Manager ======
@@ -178,9 +176,9 @@ Rejected and removed from active records
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -200,9 +198,9 @@ Authorized users:
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -223,9 +221,9 @@ Authorized users:
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -244,9 +242,9 @@ Request found -> ID: 200069107 | Name: Kareem Hamdy
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -266,9 +264,9 @@ All requests (Inorder - sorted by ID:)
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -288,9 +286,9 @@ All requests (Preorder traversal):
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -311,9 +309,9 @@ Name updated across all records successfully!
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -332,9 +330,9 @@ User found -> ID: 200076467 | Name: Omar Rashad
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -353,9 +351,9 @@ Access revoked for Omar Rashad
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -368,7 +366,7 @@ Enter your choice: 11
 Recent changes (latest first):
 - Revoked Access -> ID: 200076467 (Omar Rashad)
 - Updated Name -> ID: 200076467 to (Omar Rashad)
-- Rejected & Deleted -> ID: 200082617 (Saif Tamer)
+- Rejected & Deleted -> ID: 200082617 (Saif tamer)
 - Approved -> ID: 200076467 (Omar Ahmed)
 - Approved -> ID: 200069107 (Kareem Hamdy)
 
@@ -378,9 +376,9 @@ Recent changes (latest first):
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
@@ -400,12 +398,39 @@ Latest change: Revoked Access -> ID: 200076467 (Omar Rashad)
 3. Display pending requests
 4. Display authorized users
 5. Revoke user access
-6. Search request by ID
-7. Display all requests
-8. Display all requests
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
 9. Update user name by ID
 10. Authorized users by Name
 11. Display changes
 12. Peek pending request
 13. Search authorized user by ID
 14. Show queue and stack status
+15. Remove change record
+16. Exit
+Enter your choice: 15
+The removed record is: Revoked Access -> ID: 200076467 (Omar Rashad)
+
+====== Lab Access Manager ======
+1. Submit access request
+2. Process next request
+3. Display pending requests
+4. Display authorized users
+5. Revoke user access
+6. Search request by ID (BST)
+7. Display all requests (Inorder, Sorted by ID)
+8. Display all requests (Preorder)
+9. Update user name by ID
+10. Authorized users by Name
+11. Display changes
+12. Peek pending request
+13. Search authorized user by ID
+14. Show queue and stack status
+15. Remove change record
+16. Exit
+Enter your choice: 16
+Exiting program...
+
+C:\Users\pc\source\repos\project\x64\Debug\project.exe (process 1412) exited with code 0 (0x0).
+Press any key to close this window . . .
