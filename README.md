@@ -39,7 +39,7 @@
 
 <h2>🎯 System Overview</h2>
 
-<p><strong>University Lab Access Manager</strong> is a console-based security and access management application built from scratch in C++ for <strong>CS212 (Data Structures)</strong>. Instead of relying on STL containers, all core workflows are driven by custom array- and pointer-based data structures:</p>
+<p><strong>University Lab Access Manager</strong> is a console-based security and access management application built from scratch in C++ for <strong>CS212 (Data Structures)</strong>. Instead of using libraries , all core workflows are driven by custom array- and pointer-based data structures:</p>
 
 <ul>
   <li><strong>Circular Queue:</strong> Manages incoming lab access requests in strict FIFO order with modulo pointer wrap-around.</li>
