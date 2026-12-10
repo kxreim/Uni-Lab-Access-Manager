@@ -42,10 +42,10 @@
 <p><strong>University Lab Access Manager</strong> is a console-based security and access management application built from scratch in C++ for <strong>CS212 (Data Structures)</strong>. Instead of using libraries , all core workflows are driven by custom array- and pointer-based data structures:</p>
 
 <ul>
-  <li><strong>Circular Queue:</strong> Manages incoming lab access requests in strict FIFO order with modulo pointer wrap-around.</li>
-  <li><strong>Singly Linked List:</strong> Maintains the dynamic roster of currently authorized lab users with insertion, deletion, search, and sorting.</li>
-  <li><strong>Binary Search Tree (BST):</strong> Indexes authorized Researcher IDs for fast <code>O(log n)</code> average lookup, deletion, and sorted In-Order / Pre-Order traversals.</li>
-  <li><strong>Stack:</strong> Tracks recent access changes and administrative actions in LIFO order for quick audit inspection.</li>
+  <li><strong>Circular Queue:</strong> Holds incoming access requests in order (first come, first served) and reuses empty spaces as requests get processed.</li>
+  <li><strong>Singly Linked List:</strong> Keeps the list of approved lab users, making it easy to add new people, remove access, search, or sort them by name.</li>
+  <li><strong>Binary Search Tree (BST):</strong> Stores user IDs so we can quickly search for someone or print all records sorted from lowest to highest ID.</li>
+  <li><strong>Stack:</strong> Saves a log of recent changes (approvals, rejections, updates, and revocations) so the newest action always shows up first.</li>
 </ul>
 
 <hr>
