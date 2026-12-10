@@ -335,17 +335,17 @@ int main() {
 
         cout << "7. Display all requests \n";
 
-        cout << "8. Display all requests (Preorder)\n";
+        cout << "8. Display all requests \n";
 
         cout << "9. Update user name by ID\n";
 
         cout << "10. Authorized users by Name\n";
 
-        cout << "11. Display changes (Stack)\n";
+        cout << "11. Display changes \n";
 
         cout << "12. Peek pending request\n";
 
-        cout << "13. Search authorized user by ID (Linked List)\n";
+        cout << "13. Search authorized user by ID \n";
 
         cout << "14. Show queue and stack status\n";
 
@@ -464,7 +464,7 @@ int main() {
             if (root == NULL)
                 cout << "No requests\n";
             else {
-                cout << "All requests (Inorder - sorted by ID):\n";
+                cout << "All requests (Inorder - sorted by ID:)\n";
                 inorderTraversal(root);
             }
             break;
