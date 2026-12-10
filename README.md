@@ -122,7 +122,7 @@
       <td>System architecture, complexity analysis, and build/run instructions</td>
     </tr>
     <tr>
-      <td><code>Project108_Report.pdf</code></td>
+      <td><code>Uni_Lab_Access_Manager_Report.pdf</code></td>
       <td>Full CS212 technical report (data models, justifications, Big-O analysis, code excerpts, screenshots, and testing table)</td>
     </tr>
     <tr>
