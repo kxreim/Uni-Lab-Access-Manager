@@ -25,7 +25,7 @@
 
 <h1>Uni-Lab-Access-Manager</h1>
 
-<p>🛡️ <strong>Uni LAB SENTINEL</strong>: Built From Scratch C++ lab access control &amp; audit engine powered by custom <strong>Circular Queue</strong>, <strong>Singly Linked List</strong>, <strong>Binary Search Tree (BST)</strong>, and <strong>Stack</strong> implementations.</p>
+<p>🛡️ <strong>Uni LAB SENTINEL</strong>: Built From Scratch C++ lab access control &amp; engine powered by custom <strong>Circular Queue</strong>, <strong>Singly Linked List</strong>, <strong>Binary Search Tree (BST)</strong>, and <strong>Stack</strong> implementations.</p>
 
 <p>
   <img src="https://img.shields.io/badge/Language-C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++17">
