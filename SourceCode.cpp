@@ -331,11 +331,11 @@ int main() {
 
         cout << "5. Revoke user access\n";
 
-        cout << "6. Search request by ID\n";
+        cout << "6. Search request by ID (BST)\n";
 
-        cout << "7. Display all requests \n";
+        cout << "7. Display all requests (Inorder. Sorted by ID) \n";
 
-        cout << "8. Display all requests \n";
+        cout << "8. Display all requests (Preorder)\n";
 
         cout << "9. Update user name by ID\n";
 
