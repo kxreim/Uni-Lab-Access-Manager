@@ -6,7 +6,7 @@ const int MAX_SIZE = 100;
 
 
 string stackArr[MAX_SIZE];
-int top = -1;
+int top = -1; 
 
 bool isEmpty() {
     return (top == -1);
